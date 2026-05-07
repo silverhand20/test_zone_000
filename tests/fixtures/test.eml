@@ -1,0 +1,24 @@
+MIME-Version: 1.0
+From: Alice Test <alice@example.com>
+To: Bob Test <bob@example.com>
+Subject: Test Assignment Email
+Date: Tue, 06 May 2026 12:00:00 +0000
+Message-ID: <test-001@example.com>
+Content-Type: multipart/alternative; boundary="----=_Part_boundary_001"
+
+------=_Part_boundary_001
+Content-Type: text/plain; charset=utf-8
+
+This is the plain text body of the test email.
+It spans multiple lines to verify body extraction.
+
+------=_Part_boundary_001
+Content-Type: text/html; charset=utf-8
+
+<html>
+<body>
+<p>This is the <b>HTML</b> body of the test email.</p>
+</body>
+</html>
+
+------=_Part_boundary_001--
